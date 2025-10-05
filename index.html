@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Css -Saif</title>
+    <link rel="stylesheet icon" href="./assits/tailwind.svg" />
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="../tailwind.confige.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- header // -->
+    <nav class="container mx-auto mt-5">
+      <div class="flex justify-between items-center">
+        <img
+          class="w-52 py-3"
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tailwind_CSS_logo.svg/768px-Tailwind_CSS_logo.svg.png"
+          alt="Tailwind_CSS_logo"
+        />
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="" class="text-slate-700 hover:text-blue-600">Home</a
+          ><a href="" class="text-slate-700 hover:text-blue-600">About</a
+          ><a href="" class="text-slate-700 hover:text-blue-600">Portfolio</a
+          ><a href="" class="text-slate-700 hover:text-blue-600">Contact</a>
+          <button
+            class="text-white bg-slate-700 hover:bg-slate-200 hover:text-slate-900 py-2 px-6 rounded cursor-pointer"
+          >
+            Call me
+          </button>
+        </div>
+        <!-- Menu mobile -->
+        <div class="md:hidden" id="menu">
+          <img src="https://img.icons8.com/?size=30&id=PpSBa7iaIak3&format=png&color=000000" alt="menu icon" class="border rounded cursor-pointer">
+        </div>
+        <!-- -JS- -->
+        <div id="open" class="hidden md:hidden absolute left-7 right-6 top-16 bg-slate-100 rounded-lg drop-shadow-2xl flex flex-col items-center space-y-4 py-2 font-bold">
+          <a href="" class="text-slate-700 hover:text-blue-600">Home</a
+            ><a href="" class="text-slate-700 hover:text-blue-600">About</a
+            ><a href="" class="text-slate-700 hover:text-blue-600">Portfolio</a
+            ><a href="" class="text-slate-700 hover:text-blue-600">Contact</a>
+            <button
+              class="text-white bg-slate-700 hover:bg-slate-200 hover:text-slate-900 py-2 px-6 rounded cursor-pointer"
+            >
+              Call me
+            </button>
+        </div>
+      </div>
+    </nav>
+    <!--\\ header // -->
+
+    <!-- Main contant //-->
+    <section id="main" class="h-[93vh] flex items-center">
+      <div
+        class="container mx-auto space-x-6 px-6 py-8 flex flex-col-reverse justify-between items-center md:flex-row"
+      >
+        <div class="md:w-1/2 space-y-5 text-center md:text-left">
+          <h1 class="font-extrabold text-3xl md:text-5xl">
+            Rapidly build modern websites without ever leaving your HTML.
+          </h1>
+          <p>
+            A utility-first CSS framework packed with classes like flex, pt-4,
+            text-center and rotate-90 that can be composed to build any design,
+            directly in your markup.
+          </p>
+          <button
+            class="text-white bg-slate-700 hover:bg-slate-200 hover:text-slate-900 py-2 px-6 rounded cursor-pointer"
+          >
+            Call me
+          </button>
+        </div>
+        <!-- Main image -->
+        <img
+          src="./assits/undraw_designer_efwz.svg"
+          class="md:w-1/2"
+          alt="the main image"
+        />
+      </div>
+    </section>
+    <!--\\ Main contant //-->
+
+    <!-- The Three cols people //-->
+    <section id="authuor">
+      <div class="container mx-auto my-32 text-center px-3">
+        <!-- Titel & discription -->
+        <h1 class="text-4xl font-extrabold">" Our Best Practices "</h1>
+        <p class="my-6">
+          Tailwind automatically removes all unused CSS when building for
+          production, which means your final CSS bundle is the smallest it could
+          possibly be. In fact, most Tailwind projects ship less than 10kB of
+          CSS to the client.
+        </p>
+        <div class="mt-10 grid items-center gap-4 md:grid-cols-3">
+          <div
+            class="bg-slate-300 flex flex-col text-center px-4 py-2 justify-center items-center md:flex-row rounded-2xl shadow hover:shadow-xl"
+          >
+            <img
+              src="./assits/undraw_book-writer_ri5u.svg"
+              class="rounded-xl w-1/3"
+              alt="authuor img"
+            />
+            <div class="mt-5 md:ml-5">
+              <h1 class="font-bold text-2xl">book writer</h1>
+              <p class="leading-5 text-sm">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum
+                velit id ullam dolore, nemo tempore?
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-slate-300 flex flex-col text-center px-4 py-2 justify-center items-center md:flex-row rounded-2xl shadow hover:shadow-xl"
+          >
+            <img
+              src="./assits/undraw_reading-a-book_4cap.svg"
+              class="rounded-xl w-1/3"
+              alt="authuor img"
+            />
+            <div class="mt-5 md:ml-5">
+              <h1 class="font-bold text-2xl">reading a book</h1>
+              <p class="leading-5 text-sm">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Repellat ducimus iure nisi obcaecati unde dolores illum
+                accusantium dolorum.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-slate-300 flex flex-col text-center px-4 py-2 justify-center items-center md:flex-row rounded-2xl shadow hover:shadow-xl"
+          >
+            <img
+              src="./assits/undraw_talking-on-the-phone_lc9v.svg"
+              class="rounded-xl w-1/3"
+              alt="authuor img"
+            />
+            <div class="mt-5 md:ml-5">
+              <h1 class="font-bold text-2xl">talking on phone</h1>
+              <p class="leading-5 text-sm">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia
+                cumque deleniti dignissimos maxime placeat!
+              </p>
+            </div>
+          </div>
+          <!-- anouther desigen (last-one)-->
+          <div
+            class="bg-slate-300 flex flex-col col-auto text-center px-4 py-2 mt-12 justify-center items-center md:col-start-2 rounded-2xl shadow hover:shadow-xl"
+          >
+            <img
+              src="./assits/game-night_fxcu.svg"
+              class="w-1/3 md:-mt-16"
+              alt="authuor img"
+            />
+            <div class="mt-5">
+              <h1 class="font-bold text-2xl my-3">Video game night</h1>
+              <p class="leading-6 text-sm">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia
+                cumque deleniti dignissimos maxime placeat! Lorem ipsum dolor
+                sit amet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--\\ The Three cols people //-->
+
+    <!-- footer  //-->
+    <section id="footer">
+      <div class="mx-auto text-center mt-10 px-5 py-10 text-white bg-slate-900">
+        <div class="grid grid-cols-1 md:grid-cols-3 items-center">
+          <div class="grid">
+            <div
+              class="flex items-center justify-around md:justify-center md:gap-3"
+            >
+              <img class="w-24 md:w-32 py-3" src="./assits/tailwind.svg" />
+              <h1 class="text-white font-extrabold text-3xl md:text-5xl">Tailwind</h1>
+            </div>
+            <div
+              class="icons flex justify-center items-center space-x-5 space-y-3"
+            >
+              <img src="./assits/facebook.svg" alt="facebook" class="w-10" />
+              <img src="./assits/telegram.svg" alt="telegram" class="w-10" />
+              <img src="./assits/whatsApp.svg" alt="whatsApp" class="w-10" />
+              <img src="./assits/insta.svg" alt="instagram" class="w-10" />
+            </div>
+          </div>
+
+          <div class="flex justify-evenly">
+            <div>
+              <h2 class="font-bold my-3">Support</h2>
+              <div class="flex flex-col space-y-2">
+                <a href="#" class="text-slate-600 hover:text-slate-300">home</a>
+                <a href="#" class="text-slate-600 hover:text-slate-300"
+                  >about</a
+                >
+                <a href="#" class="text-slate-600 hover:text-slate-300"
+                  >Contact</a
+                >
+              </div>
+            </div>
+
+            <div>
+              <h2 class="font-bold my-3">Company</h2>
+              <div class="flex flex-col space-y-2">
+                <a href="#" class="text-slate-600 hover:text-slate-300">Blog</a>
+                <a href="#" class="text-slate-600 hover:text-slate-300">jobs</a>
+                <a href="#" class="text-slate-600 hover:text-slate-300"
+                  >press</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col justify-between gap-14 mt-7">
+            <form action="">
+              <input
+                type="text"
+                placeholder="Subscribe to Our Team..."
+                class="border border-slate-400 rounded-xl py-2 px-4 hover:border-slate-100 transition duration-300 transition-border"
+              />
+              <button
+                class="bg-sky-700 rounded-xl p-2 cursor-pointer hover:bg-slate-500 transition duration-150 transition-bg"
+              >
+                join us
+              </button>
+            </form>
+            <div class="">copyright © 2025 all rights reserved</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--\\ footer  //-->
+  </body>
+  <!-- Script -->
+  <script>
+    let menu = document.getElementById('menu');
+    let open = document.getElementById('open');
+
+    menu.addEventListener('click',()=>{
+      open.classList.toggle("hidden")
+    })
+  </script>
+</html>

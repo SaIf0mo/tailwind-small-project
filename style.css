@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.icons img {
+  height: 50px;
+  width: 50px;
+  cursor: pointer;
+  transition: 0.4s linear;
+}
+.icons img:last-child {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 5px;
+}
+.icons img:hover {
+  scale: 1.1;
+}
+button:hover{
+  transition: .4s ease;
+}
